@@ -175,7 +175,7 @@ Screenshots showcasing the GrabDeal application.
 
 ### Home Page
 
-![GrabDeal Home Page](public/Screenshots/Home.png)
+![GrabDeal Home Page](public/Screenshots/Home_page.png)
 
 ### About Page
 
@@ -213,23 +213,23 @@ Screenshots showcasing the GrabDeal application.
 
 ![GrabDeal Searched Product Not Found](public/Screenshots/Searched_product_not_found.png)
 
-### Checkout Form
-
-![GrabDeal Checkout Form](public/Screenshots/Checkout_form.png)
-
 ### No Products In Category
 
 ![GrabDeal No Products In Category](public/Screenshots/No_products_in_category.png)
 
+### Checkout Form
+
+![GrabDeal Checkout Form](public/Screenshots/Checkout_form.png)
+
 ## 🌐 Live Demo
 
-**Coming Soon!**
-
-<!-- Add your deployed application URL here after hosting. -->
+[Visit GrabDeal](https://grabdeal-ecommerce.netlify.app/)
 
 ## 🔗 GitHub Repository
 
-<!-- Add your GitHub repository URL here. -->
+## 🔗 GitHub Repository
+
+[View GrabDeal Source Code](https://github.com/ShubhamGaikwad01/GrabDeal)
 
 ## 🔮 Future Improvements
 
