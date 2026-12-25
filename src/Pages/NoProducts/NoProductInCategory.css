@@ -1,0 +1,99 @@
+.no-products {
+  min-height: 100vh;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  margin: 30px auto;
+  background-color: white;
+  width: 80%;
+}
+.no-products i {
+  font-size: 60px;
+  color: rgb(244, 87, 87);
+  margin-bottom: 15px;
+}
+.no-products h2 {
+  font-size: 34px;
+  color: #111827;
+  margin: 0 0 10px;
+}
+.no-products p {
+  line-height: 1.5;
+  font-size: 18px;
+  color: #6b7280;
+  margin: 0;
+  padding-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 320px) and (max-width: 600px) {
+  .no-products {
+    width: 95%;
+    min-height: 60vh;
+    padding: 35px 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+  }
+  .no-products i {
+    font-size: 45px;
+  }
+  .no-products h2 {
+    font-size: 26px;
+  }
+  .no-products p {
+    font-size: 14px;
+  }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .no-products {
+    width: 90%;
+    min-height: 65vh;
+    padding: 45px 25px;
+  }
+  .no-products i {
+    font-size: 52px;
+  }
+  .no-products h2 {
+    font-size: 30px;
+  }
+  .no-products p {
+    font-size: 16px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+  .no-products {
+    width: 85%;
+    min-height: 70vh;
+    padding: 50px 25px;
+    margin: 25px auto;
+  }
+  .no-products i {
+    font-size: 55px;
+  }
+  .no-products h2 {
+    font-size: 32px;
+  }
+  .no-products p {
+    font-size: 17px;
+  }
+}
+@media (min-width: 1201px) {
+  .no-products {
+    width: 80%;
+    min-height: 75vh;
+    padding: 60px 20px;
+    margin: 30px auto;
+  }
+  .no-products i {
+    font-size: 60px;
+  }
+  .no-products h2 {
+    font-size: 34px;
+  }
+  .no-products p {
+    font-size: 18px;
+  }
+}

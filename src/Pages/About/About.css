@@ -1,0 +1,595 @@
+.about-hero {
+  height: 400px;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: radial-gradient(circle at center, #506186, #111827);
+  color: white;
+}
+
+.about-hero-content {
+  width: 70%;
+}
+
+.about-small-title {
+  width: max-content;
+  margin: 0 auto 15px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: rgba(17, 24, 39, 0.401);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-hero h1 {
+  font-size: 50px;
+  font-weight: bolder;
+  margin-bottom: 20px;
+  text-shadow: 0 0 25px black;
+}
+
+.about-hero p {
+  font-size: 15px;
+  text-shadow: 0 0 15px black;
+  color: yellow;
+}
+.about-hero p:first-child {
+  border: 1px solid #2563eb;
+}
+.about-section {
+  width: 90%;
+  min-height: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.about-image {
+  height: 350px;
+  width: 50%;
+}
+
+.about-image img {
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+.about-content {
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.about-heading {
+  width: max-content;
+  padding: 5px 10px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.about-content h2 {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 45px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 15px;
+  margin-bottom: 15px;
+  color: gray;
+}
+.about-content p:first-child {
+  color: #2563eb;
+}
+.about-features {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-title {
+  width: 70%;
+  margin: 0 auto 45px;
+}
+
+.about-title p {
+  width: max-content;
+  margin: 0 auto 10px;
+  padding: 5px 10px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  color: #2563eb;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-title h2 {
+  font-size: 35px;
+  font-weight: 800;
+}
+
+.feature-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 25px;
+}
+
+.feature-card {
+  width: 30%;
+  padding: 35px 25px;
+  background-color: white;
+  border-radius: 15px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card i {
+  font-size: 32px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: gray;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.about-stats {
+  width: 90%;
+  margin: 50px auto;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.stat h2 {
+  font-size: 35px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.stat p {
+  font-size: 15px;
+  color: gray;
+}
+
+@media (min-width: 320px) and (max-width: 600px) {
+  .about-hero {
+    width: calc(100% - 20px);
+    height: auto;
+    min-height: 230px;
+    margin: 15px auto;
+    padding: 20px 15px;
+    border-radius: 16px;
+  }
+
+  .about-hero-content {
+    width: 100%;
+  }
+
+  .about-small-title {
+    max-width: 100%;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .about-hero h1 {
+    font-size: 26px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .about-hero p {
+    font-size: 13px;
+    line-height: 1.3;
+    padding: 10 10px;
+  }
+
+  .about-section {
+    width: calc(100% - 24px);
+    min-height: auto;
+    margin: 25px auto;
+    padding: 15px;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 16px;
+  }
+
+  .about-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .about-image img {
+    padding: 5px;
+  }
+
+  .about-content {
+    width: 100%;
+    padding: 10px 2px;
+  }
+
+  .about-heading {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+
+  .about-content h2 {
+    font-size: 25px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .about-content p {
+    font-size: 12px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .about-features {
+    padding: 30px 12px;
+  }
+
+  .about-title {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .about-title p {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .about-title h2 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .feature-container {
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .feature-card {
+    width: 80%;
+    padding: 25px 20px;
+    border-radius: 12px;
+  }
+
+  .feature-card i {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .feature-card p {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+
+  .about-stats {
+    width: calc(100% - 25px);
+    margin: 25px auto;
+    padding: 25px 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 25px 0;
+    border-radius: 16px;
+  }
+
+  .stat {
+    width: 45%;
+  }
+
+  .stat h2 {
+    font-size: 25px;
+    margin-bottom: 0;
+  }
+
+  .stat p {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .about-hero {
+    width: 94%;
+    height: 300px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+  }
+
+  .about-hero-content {
+    width: 90%;
+  }
+
+  .about-hero h1 {
+    font-size: 38px;
+    line-height: 1.2;
+  }
+
+  .about-hero p {
+    line-height: 1.3;
+  }
+
+  .about-section {
+    width: 94%;
+    min-height: auto;
+    margin: 35px auto;
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 20px;
+  }
+
+  .about-image {
+    width: 100%;
+    height: 280px;
+  }
+
+  .about-content {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+    line-height: 1;
+  }
+
+  .about-content p {
+    line-height: 1.2;
+  }
+
+  .about-features {
+    padding: 40px 20px;
+  }
+
+  .about-title {
+    width: 90%;
+    margin-bottom: 30px;
+  }
+
+  .about-title h2 {
+    font-size: 30px;
+    line-height: 1;
+  }
+
+  .feature-container {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .feature-card {
+    width: 48%;
+    padding: 25px 20px;
+  }
+
+  .feature-card:last-child {
+    width: 100%;
+  }
+
+  .about-stats {
+    width: 95%;
+    margin: 35px auto;
+    padding: 35px 15px;
+  }
+
+  .stat h2 {
+    font-size: 28px;
+    margin-bottom: 0;
+  }
+
+  .stat p {
+    font-size: 14px;
+    line-height: 1;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .about-hero {
+    width: 92%;
+    height: 350px;
+    padding: 25px;
+  }
+
+  .about-hero-content {
+    width: 80%;
+  }
+
+  .about-hero h1 {
+    font-size: 42px;
+  }
+
+  .about-section {
+    width: 92%;
+    min-height: 420px;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .about-image {
+    width: 48%;
+    height: 320px;
+  }
+
+  .about-content {
+    width: 52%;
+    padding: 15px;
+  }
+
+  .about-content h2 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .about-features {
+    padding: 40px 20px;
+  }
+
+  .about-title {
+    width: 80%;
+    margin-bottom: 35px;
+  }
+
+  .about-title h2 {
+    font-size: 32px;
+  }
+
+  .feature-container {
+    width: 95%;
+    gap: 18px;
+  }
+
+  .feature-card {
+    width: 33.33%;
+    padding: 25px 15px;
+  }
+
+  .feature-card h3 {
+    font-size: 18px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+  }
+
+  .about-stats {
+    width: 92%;
+    padding: 40px 20px;
+  }
+
+  .stat h2 {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1201px) {
+  .about-hero {
+    height: 400px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .about-hero-content {
+    width: 70%;
+  }
+
+  .about-hero h1 {
+    font-size: 50px;
+  }
+
+  .about-section {
+    width: 90%;
+    min-height: 450px;
+    padding: 30px;
+    gap: 40px;
+  }
+
+  .about-image {
+    height: 350px;
+    width: 50%;
+  }
+
+  .about-content {
+    width: 50%;
+    padding: 20px;
+  }
+
+  .about-content h2 {
+    font-size: 38px;
+    line-height: 45px;
+  }
+
+  .about-features {
+    padding: 50px 20px;
+  }
+
+  .about-title {
+    width: 70%;
+    margin-bottom: 45px;
+  }
+
+  .about-title h2 {
+    font-size: 35px;
+  }
+
+  .feature-container {
+    width: 90%;
+    gap: 25px;
+  }
+
+  .feature-card {
+    width: 30%;
+    padding: 35px 25px;
+  }
+
+  .about-stats {
+    width: 90%;
+    margin: 50px auto;
+    padding: 50px 20px;
+  }
+
+  .stat h2 {
+    font-size: 35px;
+  }
+
+  .stat p {
+    font-size: 15px;
+  }
+}

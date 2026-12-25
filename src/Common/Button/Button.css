@@ -1,0 +1,49 @@
+.btn {
+  height: max-content;
+  width: max-content;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+@media (min-width: 320px) and (max-width: 600px) {
+  .btn {
+    padding: 8px 15px;
+    font-size: 10px;
+    border-radius: 6px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .btn {
+    padding: 7px 12px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .btn {
+    padding: 8px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+  }
+}
+
+@media (min-width: 1201px) {
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}

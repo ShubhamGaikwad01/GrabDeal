@@ -1,0 +1,6 @@
+.products-rendering-container .cards-container {
+  height: max-content;
+  justify-content: space-evenly;
+  overflow: visible;
+  flex-wrap: wrap; 
+}

@@ -1,0 +1,277 @@
+.adSection-container {
+  height: 500px;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.adSection {
+  height: 450px;
+  width: 90%;
+  background: linear-gradient(to right, #111827, #506186);
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  display: flex;
+  overflow: hidden;
+  margin: auto;
+}
+
+.adSection-Left {
+  height: 100%;
+  width: 60%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.offer-section {
+  color: white;
+  height: 100%;
+  width: 55%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-shadow: 0 0px 25px #111827;
+}
+
+.offer-section p:first-child {
+  width: max-content;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: rgba(17, 24, 39, 0.401);
+  font-size: 17px;
+  letter-spacing: 2px;
+  color: yellow;
+  border: 1px solid #2563eb;
+}
+
+.offer-section h1 {
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 55px;
+  margin-bottom: 15px;
+}
+
+.offer-section h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+  color: yellow;
+}
+
+.offer-section p {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.adSection-right {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.adSection-right img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+@media (min-width: 320px) and (max-width: 600px) {
+  .adSection-container {
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .adSection {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+    border-radius: 15px;
+    background: linear-gradient(to bottom, #111827, #506186);
+  }
+
+  .adSection-Left {
+    width: 100%;
+    height: auto;
+    min-height: 280px;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .offer-section {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    box-sizing: border-box;
+    align-items: center;
+    text-align: center;
+  }
+
+  .offer-section p:first-child {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .offer-section h1 {
+    font-size: 26px;
+    padding: 5px 10px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .offer-section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .offer-section p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .adSection-right {
+    width: 100%;
+    height: 190px;
+    margin: 0;
+    padding: 5px 15px 15px;
+    box-sizing: border-box;
+  }
+
+  .adSection-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .adSection-container {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .adSection {
+    width: 95%;
+    height: 390px;
+  }
+
+  .adSection-Left {
+    width: 55%;
+  }
+
+  .offer-section {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .offer-section p:first-child {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .offer-section h1 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .offer-section h2 {
+    font-size: 24px;
+  }
+
+  .offer-section p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .adSection-right {
+    width: 45%;
+    height: 100%;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .adSection-right img {
+    width: 100%;
+    height: 85%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .adSection-container {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .adSection {
+    width: 92%;
+    height: 420px;
+  }
+
+  .adSection-Left {
+    width: 58%;
+    padding-left: 30px;
+  }
+
+  .offer-section {
+    width: 100%;
+    padding: 20px 25px;
+    box-sizing: border-box;
+  }
+
+  .offer-section p:first-child {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .offer-section h1 {
+    font-size: 34px;
+    line-height: 1.15;
+  }
+
+  .offer-section h2 {
+    font-size: 27px;
+  }
+
+  .offer-section p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .adSection-right {
+    width: 42%;
+    height: 100%;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .adSection-right img {
+    width: 100%;
+    height: 90%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+@media (min-width: 1201px) {
+  .adSection-right {
+    width: 40%;
+    height: 100%;
+  }
+
+  .adSection-right img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    object-position: center;
+  }
+}

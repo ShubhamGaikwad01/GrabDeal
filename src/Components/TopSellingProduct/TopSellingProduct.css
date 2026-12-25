@@ -1,0 +1,39 @@
+.best-selling-container {
+  height: auto;
+  width: 100%;
+  padding-top: 40px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+@media (min-width: 320px) and (max-width: 600px) {
+  .best-selling-container {
+    padding-top: 15px;
+  }
+
+  .best-selling-container .cards-container {
+    width: 100%;
+    padding: 0 8px;
+    gap: 10px;
+    box-sizing: border-box;
+  }
+
+  .best-selling-container .single-card {
+    width: 180px;
+    min-width: 180px;
+  }
+}
+
+/* Tablet: 601px - 900px */
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .best-selling-container {
+    padding-top: 25px;
+  }
+
+  .best-selling-container .cards-container {
+    padding: 0 15px;
+    gap: 15px;
+    box-sizing: border-box;
+  }
+}

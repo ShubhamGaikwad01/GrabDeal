@@ -1,0 +1,323 @@
+.footer {
+  width: 100%;
+  background: #111827;
+  color: white;
+}
+.footerContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  box-sizing: border-box;
+}
+.footerBrand {
+  width: 280px;
+}
+.footerBrand h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.footerBrand h2 span {
+  color: #2563eb;
+}
+.footerBrand p {
+  color: #9ca3af;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.socialIcons {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+.socialIcons a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background: #1f2937;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+.socialIcons a:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footerLinks h3,
+.footerNewsletter h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.footerLinks a {
+  color: #9ca3af;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+.footerLinks a:hover {
+  color: white;
+  transform: translateX(2px);
+}
+.footerNewsletter {
+  width: 280px;
+}
+.footerNewsletter p {
+  color: #9ca3af;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.subscribeBox {
+  display: flex;
+  width: 100%;
+}
+.subscribeBox input {
+  width: 65%;
+  height: 40px;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background: white;
+  color: #111827;
+  border-radius: 8px 0px 0px 8px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+.subscribeBox button {
+  width: 35%;
+  height: 40px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0px 8px 8px 0px;
+  transition: 0.2s ease;
+}
+.subscribeBox button:hover {
+  background: #1d4ed8;
+}
+.footerBottom {
+  max-width: 90%;
+  margin: auto;
+  padding: 20px 40px;
+  border-top: 1px solid rgba(245, 245, 245, 0.492);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: gray;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+.footerBottom div {
+  display: flex;
+  gap: 10px;
+}
+.footerBottom a {
+  color: gray;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+.footerBottom a:hover {
+  color: #ffffff;
+}
+@media (min-width: 320px) and (max-width: 600px) {
+  .footerContainer {
+    padding: 30px 18px;
+    flex-direction: column;
+    gap: 25px;
+  }
+  .footerBrand,
+  .footerLinks,
+  .footerNewsletter {
+    width: 100%;
+  }
+  .footerBrand h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  .footerBrand p,
+  .footerNewsletter p,
+  .footerLinks a {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .socialIcons {
+    margin-top: 12px;
+    gap: 10px;
+  }
+  .socialIcons a {
+    width: 34px;
+    height: 34px;
+  }
+  .footerLinks {
+    gap: 9px;
+  }
+  .footerLinks h3,
+  .footerNewsletter h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+  .footerNewsletter p {
+    margin-bottom: 15px;
+  }
+  .subscribeBox {
+    width: 100%;
+  }
+  .subscribeBox input {
+    width: 65%;
+    height: 38px;
+    font-size: 12px;
+  }
+  .subscribeBox button {
+    width: 35%;
+    height: 38px;
+    font-size: 12px;
+  }
+  .footerBottom {
+    width: 90%;
+    padding: 15px 0;
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    font-size: 11px;
+  }
+  .footerBottom div {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .footerContainer {
+    padding: 35px 25px;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .footerBrand {
+    width: 45%;
+  }
+  .footerLinks {
+    width: 40%;
+    gap: 8px;
+  }
+  .footerNewsletter {
+    width: 45%;
+  }
+  .footerBrand h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  .footerBrand p,
+  .footerNewsletter p,
+  .footerLinks a {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .footerLinks h3,
+  .footerNewsletter h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+  .socialIcons {
+    gap: 8px;
+    margin-top: 15px;
+  }
+  .socialIcons a {
+    width: 34px;
+    height: 34px;
+  }
+  .footerNewsletter p {
+    margin-bottom: 15px;
+  }
+  .subscribeBox input,
+  .subscribeBox button {
+    height: 36px;
+    font-size: 12px;
+  }
+  .footerBottom {
+    padding: 15px 0;
+    font-size: 11px;
+  }
+  .footerBottom div {
+    gap: 15px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+  .footerContainer {
+    max-width: 100%;
+    padding: 45px 25px;
+    gap: 25px;
+    justify-content: space-between;
+  }
+  .footerBrand {
+    width: 24%;
+  }
+  .footerLinks {
+    gap: 9px;
+  }
+  .footerNewsletter {
+    width: 24%;
+  }
+  .footerBrand h2 {
+    font-size: 26px;
+  }
+  .footerBrand p,
+  .footerNewsletter p,
+  .footerLinks a {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .footerLinks h3,
+  .footerNewsletter h3 {
+    font-size: 15px;
+  }
+  .subscribeBox input {
+    width: 62%;
+    font-size: 12px;
+  }
+  .subscribeBox button {
+    width: 38%;
+    font-size: 12px;
+  }
+  .footerBottom {
+    padding: 18px 25px;
+  }
+}
+@media (min-width: 1201px) {
+  .footerContainer {
+    width: 100%;
+    max-width: 1200px;
+    padding: 60px 40px;
+    gap: 50px;
+  }
+  .footerBrand {
+    width: 280px;
+  }
+  .footerNewsletter {
+    width: 280px;
+  }
+  .footerBrand h2 {
+    font-size: 28px;
+  }
+  .footerBrand p,
+  .footerNewsletter p,
+  .footerLinks a {
+    font-size: 14px;
+  }
+  .footerBottom {
+    padding: 20px 40px;
+  }
+}
