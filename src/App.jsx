@@ -15,7 +15,7 @@ import FootwearProduct from "./Pages/FootwearCategory/FootwearProduct";
 import AllProducts from "./Pages/AllProducts/AllProducts";
 import HomeFurnitureProduct from "./Pages/HomeFurnitureCategory/HomeFurnitureProduct";
 import Cart from "./Pages/Cart/Cart";
-import Wishlistcart from "./Pages/WishlistCart/Wishlistcart";
+import Wishlistcart from "./Pages/WishlistCart/WishlistCart";
 import BeautyProduct from "./Pages/BeautyCategory/BeautyProduct";
 import CheckoutForm from "./Pages/CheckoutForm/CheckoutForm";
 import { ToastContainer, toast } from "react-toastify";
@@ -113,7 +113,7 @@ const App = () => {
   return (
     <div className="mainComponent">
 
-      <ToastContainer 
+      <ToastContainer
         position="top-right"
         autoClose={1500}
         theme="colored"
