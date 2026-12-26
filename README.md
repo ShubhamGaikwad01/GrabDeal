@@ -320,7 +320,7 @@ Screenshots showcasing the GrabDeal application.
 React Frontend Developer
 
 - **GitHub:** [GitHub Profile](https://github.com/ShubhamGaikwad01)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/)
+- **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/shubham-gaikwad-97a7a3256)
 
 ---
 
