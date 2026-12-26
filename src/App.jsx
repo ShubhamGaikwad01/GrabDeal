@@ -1,22 +1,21 @@
-
 import { useState } from "react";
 import "./App.css";
 import { Route, Routes } from "react-router-dom";
-import SearchedProduct from "./Pages/SearchedProducts/SearchedProduct";
 import Main from "./Main/Main";
 import Header from "./Components/Header/Header";
-import Footer from "./Components/Footer/Footer";
 import About from "./Pages/About/About";
 import Support from "./Pages/Support/Support";
+import Footer from "./Components/Footer/Footer";
+import AllProducts from "./Pages/AllProducts/AllProducts";
 import MobileProduct from "./Pages/MobilesCategory/MobileProduct";
 import ClothingProduct from "./Pages/ClothingCategory/ClothingProduct";
 import ElectronicProduct from "./Pages/ElectronicsCategory/ElectronicProduct";
 import FootwearProduct from "./Pages/FootwearCategory/FootwearProduct";
-import AllProducts from "./Pages/AllProducts/AllProducts";
-import HomeFurnitureProduct from "./Pages/HomeFurnitureCategory/HomeFurnitureProduct";
-import Cart from "./Pages/Cart/Cart";
-import Wishlistcart from "./Pages/WishlistCart/WishlistCart";
 import BeautyProduct from "./Pages/BeautyCategory/BeautyProduct";
+import HomeFurnitureProduct from "./Pages/HomeFurnitureCategory/HomeFurnitureProduct";
+import SearchedProduct from "./Pages/SearchedProducts/SearchedProduct";
+import Wishlistcart from "./Pages/WishlistCart/WishlistCart";
+import Cart from "./Pages/Cart/Cart";
 import CheckoutForm from "./Pages/CheckoutForm/CheckoutForm";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -27,7 +26,7 @@ const App = () => {
   const [cartProducts, setCartProducts] = useState([]);
   const [wishlistProduct, setWishlistProduct] = useState([]);
 
-  const MAX_QUANTITY = 5;
+  const max_quantity = 5;
 
   const addToWishlist = (product) => {
     const alreadyExists = wishlistProduct.some(
@@ -54,7 +53,7 @@ const App = () => {
       (item) => item.id === product.id
     );
 
-    if (existingProduct?.quantity >= MAX_QUANTITY) {
+    if (existingProduct?.quantity >= max_quantity) {
       toast.info("Maximum quantity limit reached!");
       return;
     }
@@ -93,7 +92,7 @@ const App = () => {
   const increaseQuantity = (product) => {
     setCartProducts((prev) =>
       prev.map((item) =>
-        item.id === product.id && item.quantity < MAX_QUANTITY
+        item.id === product.id && item.quantity < max_quantity
           ? { ...item, quantity: item.quantity + 1 }
           : item
       )

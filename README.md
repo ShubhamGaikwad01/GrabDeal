@@ -39,152 +39,147 @@ The application focuses on reusable components, client-side navigation, state ma
 ## 📁 Project Structure
 
 ```text
-EcommerceWeb/
+GrabDeal/
 │
 ├── public/
+│   │
 │   ├── image/
-│   │   ├── About_shopping_bg.png
-│   │   ├── Adsection_image.png
-│   │   ├── Amazon_alexa.png
-│   │   ├── Apple_airpods_headphone.png
-│   │   ├── Apple_airpods_pro_2.png
-│   │   ├── Apple_charger.png
-│   │   ├── Apple_watch.png
-│   │   ├── Beats_solo_4_headphone.png
-│   │   ├── Beauty_background.png
-│   │   ├── Black_white_stripped_sweatshirt.png
-│   │   ├── Blue_cheques_shirt.png
-│   │   ├── Brown_bodycon_onepiece.png
-│   │   ├── Brown_textured_shirt.png
-│   │   ├── Casual_backpack.png
-│   │   ├── Chequed_white_and_sky_shirt.png
-│   │   ├── Chocolate_brown_bodycon_minidress.png
-│   │   ├── Chocolate_brown_short_dress.png
-│   │   ├── Clothing_background.png
-│   │   ├── Ecommerce_main_bg.png
-│   │   ├── Electronics_background.png
-│   │   ├── Evofox_gaming_mouse.png
-│   │   ├── Footwear_background.png
-│   │   ├── Gaming_headphone.png
-│   │   ├── Gaming_keyboard.png
-│   │   ├── Gaming_mouse_white.png
-│   │   ├── Google_pixel_9_pro.png
-│   │   ├── Home_and_furniture_background.png
-│   │   ├── Hotpink_minidress.png
-│   │   ├── Inners_with_shorts_set_womens.png
-│   │   ├── Iphone_13.png
-│   │   ├── Iphone_16.png
-│   │   ├── Iphone_16_pro_max.png
-│   │   ├── Iphone_17_pro_max.png
-│   │   ├── Iqoo_15_ultra.png
-│   │   ├── Jbl_flip_5_bluetooth_speaker.png
-│   │   ├── Jbl_vibe_200_tws.png
-│   │   ├── Jbl_vibe_900.png
-│   │   ├── Jbl_wireless_headphones_sky.png
-│   │   ├── Lakme_liquid_foundation.png
-│   │   ├── Lenovo_laptop_slim3.png
-│   │   ├── Magsafe_powerbank.png
-│   │   ├── Mamaearth_vitamine_c_serum.png
-│   │   ├── Maybelline_fitme_compact_powder.png
-│   │   ├── Maybelline_sensational_maskara.png
-│   │   ├── Mens_baggy_grey_jeans.png
-│   │   ├── Mens_baggy_sky_jeans.png
-│   │   ├── Mens_formal_trousers.png
-│   │   ├── Mens_hoodie.png
-│   │   ├── Mens_stripped_shirt_with_inners.png
-│   │   ├── Mi_phone_13.png
-│   │   ├── Mobiles_background.png
-│   │   ├── Multifunctional_backpack.png
-│   │   ├── New_arrival_bg.jpg
-│   │   ├── Nike_air_monarch_shoes.png
-│   │   ├── Nike_air_shoes_bw.png
-│   │   ├── Nivea_soft_moisturiser.png
-│   │   ├── Oneplus_12.png
-│   │   ├── Realme_buds_air7.png
-│   │   ├── Realme_buds_t110.png
-│   │   ├── Redmi_15.png
-│   │   ├── Red_deep_neck_minidress.png
-│   │   ├── Red_shirt_with_inners.png
-│   │   ├── Samsung_galaxy_s25_ultra.png
-│   │   ├── Samsung_galaxy_s26_ultra.png
-│   │   ├── Silver_and_black_analogue_watch.png
-│   │   ├── Sky_stripped_shirt.png
-│   │   ├── Stainless_steel_analogue_watch.png
-│   │   ├── White_sneakers.png
-│   │   ├── Wired_headphone.png
-│   │   ├── Womens_bodycon_red_minidress.png
-│   │   ├── Womens_onepiece_frock.png
-│   │   ├── Xiaomi_14_ultra.png
-│   │   ├── Xiaomi_15.png
-│   │   └── Xiaomi_15_ultra.png
+│   │   └── (Product images, category backgrounds, and website images)
 │   │
-│   ├── Screenshots/
-│   │   ├── About.png
-│   │   ├── All_products.png
-│   │   ├── Checkout_form.png
-│   │   ├── Empty_shopping_cart.png
-│   │   ├── Empty_wishlist_cart.png
-│   │   ├── Home_page.png
-│   │   ├── No_products_in_category.png
-│   │   ├── Searched_product.png
-│   │   ├── Searched_product_not_found.png
-│   │   ├── Shopping_cart.png
-│   │   ├── Support.png
-│   │   └── Wishlist_cart.png
-│   │
-│   └── faviconGD.jpg
+│   └── Screenshots/
+│       ├── About.png
+│       ├── All_products.png
+│       ├── Checkout_form.png
+│       ├── Empty_shopping_cart.png
+│       ├── Empty_wishlist_cart.png
+│       ├── Home_page.png
+│       ├── No_products_in_category.png
+│       ├── Searched_product.png
+│       ├── Searched_product_not_found.png
+│       ├── Shopping_cart.png
+│       ├── Support.png
+│       └── Wishlist_cart.png
 │
 ├── src/
 │   │
 │   ├── assets/
-│   │   ├── hero.png
-│   │   ├── react.svg
-│   │   └── vite.svg
+│   │   └── favicon.jpg
 │   │
 │   ├── Common/
 │   │   ├── ArrowButton/
+│   │   │   ├── ArrowButton.css
+│   │   │   └── ArrowButton.jsx
+│   │   │
 │   │   ├── Button/
+│   │   │   ├── Button.css
+│   │   │   └── Button.jsx
+│   │   │
 │   │   ├── Card/
+│   │   │   ├── Card.css
+│   │   │   └── Card.jsx
+│   │   │
 │   │   └── CardContainerCss/
+│   │       └── CardContainer.css
 │   │
 │   ├── Components/
 │   │   ├── AdvertisementSection/
+│   │   │   ├── AdSection.css
+│   │   │   └── AdSection.jsx
+│   │   │
 │   │   ├── Footer/
+│   │   │   ├── Footer.css
+│   │   │   └── Footer.jsx
+│   │   │
 │   │   ├── GreetComponent/
+│   │   │   ├── GreetComponent.css
+│   │   │   └── GreetComponent.jsx
+│   │   │
 │   │   ├── Header/
+│   │   │   ├── Header.css
+│   │   │   └── Header.jsx
+│   │   │
 │   │   ├── NewArrivals/
+│   │   │   ├── NewArrival.css
+│   │   │   └── NewArrival.jsx
+│   │   │
 │   │   ├── ProductsCategories/
+│   │   │   ├── ProductsCategories.css
+│   │   │   └── ProductsCategories.jsx
+│   │   │
 │   │   ├── ScrollToTop/
+│   │   │   └── ScrollToTop.jsx
+│   │   │
 │   │   ├── Service/
+│   │   │   ├── Service.css
+│   │   │   └── Service.jsx
+│   │   │
 │   │   └── TopSellingProduct/
+│   │       ├── TopSellingProduct.css
+│   │       └── TopSellingProduct.jsx
 │   │
 │   ├── Data/
 │   │   ├── Categories.jsx
 │   │   └── Products.jsx
 │   │
 │   ├── Main/
-│   │   ├── Main.jsx
-│   │   └── Main.css
+│   │   ├── Main.css
+│   │   └── Main.jsx
 │   │
 │   ├── Pages/
 │   │   ├── About/
+│   │   │   ├── About.css
+│   │   │   └── About.jsx
+│   │   │
 │   │   ├── AllProducts/
+│   │   │   └── AllProducts.jsx
+│   │   │
 │   │   ├── BeautyCategory/
+│   │   │   └── BeautyProduct.jsx
+│   │   │
 │   │   ├── Cart/
+│   │   │   ├── Cart.css
+│   │   │   └── Cart.jsx
+│   │   │
 │   │   ├── CheckoutForm/
+│   │   │   ├── CheckoutForm.css
+│   │   │   └── CheckoutForm.jsx
+│   │   │
 │   │   ├── ClothingCategory/
+│   │   │   └── ClothingProduct.jsx
+│   │   │
 │   │   ├── ElectronicsCategory/
+│   │   │   └── ElectronicProduct.jsx
+│   │   │
 │   │   ├── FootwearCategory/
+│   │   │   └── FootwearProduct.jsx
+│   │   │
 │   │   ├── HomeFurnitureCategory/
+│   │   │   └── HomeFurnitureProduct.jsx
+│   │   │
 │   │   ├── MobilesCategory/
+│   │   │   └── MobileProduct.jsx
+│   │   │
 │   │   ├── NoProducts/
+│   │   │   ├── NoProductInCategory.css
+│   │   │   └── NoProductInCategory.jsx
+│   │   │
 │   │   ├── ProductNotFound/
+│   │   │   ├── ProductNotFound.css
+│   │   │   └── ProductNotFound.jsx
+│   │   │
 │   │   ├── SearchedProducts/
+│   │   │   └── SearchedProduct.jsx
+│   │   │
 │   │   ├── Support/
+│   │   │   ├── Support.css
+│   │   │   └── Support.jsx
+│   │   │
 │   │   └── WishlistCart/
+│   │       ├── WishlistCart.css
+│   │       └── WishlistCart.jsx
 │   │
-│   ├── App.jsx
 │   ├── App.css
+│   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
 │
