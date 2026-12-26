@@ -313,14 +313,6 @@ Screenshots showcasing the GrabDeal application.
 
 [View GrabDeal Source Code](https://github.com/ShubhamGaikwad01/GrabDeal)
 
-## 🔮 Future Improvements
-
-- Backend integration for managing products and users.
-- Database integration for storing product and customer information.
-- User authentication and authorization.
-- Online payment gateway integration.
-- Order management and order tracking functionality.
-
 ## 👨‍💻 Author
 
 **Shubham Gaikwad**
