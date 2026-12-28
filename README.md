@@ -23,18 +23,18 @@ The application focuses on reusable components, client-side navigation, state ma
 
 ## 🛠️ Tech Stack
 
-| Technology         | Purpose                                          |
-| ------------------ | ------------------------------------------------ |
-| React              | Building reusable user interface components      |
-| React DOM          | Rendering React components in the browser        |
-| JavaScript (ES6+)  | Application logic and functionality              |
-| HTML5              | Structuring web pages                            |
-| CSS3               | Styling and responsive layouts                   |
-| React Router DOM   | Client-side routing and navigation               |
-| React Toastify     | Displaying toast notifications and user feedback |
-| Vite               | Development server and production build tool     |
-| ESLint             | Code quality and error checking                  |
-| Visual Studio Code | Development environment                          |
+| Technology | Purpose |
+|---|---|
+| React | Building reusable user interface components |
+| React DOM | Rendering React components in the browser |
+| JavaScript (ES6+) | Application logic and functionality |
+| HTML5 | Structuring web pages |
+| CSS3 | Styling and responsive layouts |
+| React Router DOM | Client-side routing and navigation |
+| React Toastify | Displaying toast notifications and user feedback |
+| Vite | Development server and production build tool |
+| ESLint | Code quality and error checking |
+| Visual Studio Code | Development environment |
 
 ## 📁 Project Structure
 
@@ -42,6 +42,8 @@ The application focuses on reusable components, client-side navigation, state ma
 GrabDeal/
 │
 ├── public/
+│   │
+│   ├── _redirects
 │   │
 │   ├── image/
 │   │   └── (Product images, category backgrounds, and website images)
@@ -241,12 +243,12 @@ http://localhost:5173
 
 ## 📜 Available Scripts
 
-| Command           | Description                              |
-| ----------------- | ---------------------------------------- |
-| `npm run dev`     | Starts the Vite development server.      |
-| `npm run build`   | Generates an optimized production build. |
-| `npm run preview` | Previews the production build locally.   |
-| `npm run lint`    | Checks the code using ESLint.            |
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the Vite development server. |
+| `npm run build` | Generates an optimized production build. |
+| `npm run preview` | Previews the production build locally. |
+| `npm run lint` | Checks the code using ESLint. |
 
 ## 📸 Screenshots
 
@@ -308,7 +310,7 @@ Screenshots showcasing the GrabDeal application.
 
 [View GrabDeal Source Code](https://github.com/ShubhamGaikwad01/GrabDeal)
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Shubham Gaikwad**
 
